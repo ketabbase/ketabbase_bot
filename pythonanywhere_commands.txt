@@ -1,0 +1,37 @@
+==========================================
+دستورات مهم برای PythonAnywhere
+==========================================
+
+1. رفتن به پوشه ربات:
+   cd ~/bots
+
+2. نصب کتابخانه‌ها:
+   pip3.10 install --user -r requirements.txt
+
+3. تست ربات:
+   python3.10 bot.py
+
+4. اجرای ربات در پس‌زمینه:
+   nohup python3.10 bot.py > bot.log 2>&1 &
+
+5. مشاهده لاگ‌ها:
+   tail -f bot.log
+
+6. توقف ربات:
+   pkill -f "python3.10 bot.py"
+
+7. بررسی ربات‌های در حال اجرا:
+   ps aux | grep bot.py
+
+==========================================
+تنظیمات Task در PythonAnywhere:
+==========================================
+
+Command برای Always-on task:
+cd ~/bots && python3.10 bot.py
+
+یا:
+
+cd ~/bots && nohup python3.10 bot.py > bot.log 2>&1 &
+
+==========================================
